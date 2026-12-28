@@ -1,38 +1,33 @@
 # Yoke
 
-An independent macOS controller for the Universal Audio OX Amp Top Box. Every OX in the room on one screen, the whole rig editable in place, the front panel from software or MIDI, all four insert slots on every channel, and an MCP server so an agent can run the box.
+Yoke is a controller for the Universal Audio OX Amp Top Box, available for Mac, iPad and iPhone. It provides access to the unit's mixer, microphones, effects and outputs, including settings that Universal Audio's own app does not expose.
 
-This repository holds the downloads and release notes. Yoke's source is not published; the "Source code" archives GitHub attaches to each release contain only this README.
+**[Get Yoke on the App Store](https://apps.apple.com/app/id6814677910)**. One purchase covers the Mac, iPad and iPhone versions.
 
-**[Download Yoke for Mac](https://github.com/Symbia-Labs/yoke-releases/releases)** — the newest build is at the top; open the DMG and drag Yoke to Applications.
+- [Product page](https://www.symbia-labs.com/yoke/), with the current price and version
+- [Quick Start](https://www.symbia-labs.com/yoke/docs/quickstart/)
+- [Documentation](https://www.symbia-labs.com/yoke/docs/)
 
 ## Requirements
 
-- macOS 13 or later, on Apple Silicon or Intel (one universal app, from 1.0.0-rc.4).
-- An OX Amp Top Box on firmware 1.2.0, on the same network as the Mac or reachable by address.
+- macOS 13 or later on Apple silicon or Intel, or iOS and iPadOS 16 or later.
+- An OX Amp Top Box on firmware 1.2.0, on the same network or reachable by its address.
 
-## Installing
+## Beta builds
 
-Yoke is signed with our Developer ID and notarized by Apple, so it opens without a Gatekeeper warning.
+The [releases](https://github.com/Symbia-Labs/yoke-releases/releases) in this repository are beta builds for the Mac, up to 1.0.0-rc.4 of September 21, 2026. They came before the App Store version, which is the current one. Builds from 1.0.0-rc.3 onward keep working after the beta ends on December 31, 2026. Earlier builds stop on that date.
 
-1. Open the DMG and drag **Yoke** to Applications.
-2. On first launch macOS asks **"Allow Yoke to find devices on local networks?"** Click **Allow**. Yoke finds OX units with mDNS and talks to them over the LAN; without this it sees nothing.
+Yoke's source is not published. The "Source code" archives that GitHub attaches to each release contain only this README.
 
-Builds downloaded before September 21, 2026 were unsigned. Installing a signed build over one of those keeps your settings, and macOS asks for the network permission once more.
+## Settings Yoke does not change
 
-## Beta terms
+- Speaker impedance is never written.
+- Presets are saved only when you select Save or Save new. Yoke does not delete, move, import or export them.
+- Firmware updates, passwords and reset functions remain in Universal Audio's app.
 
-Everything in Yoke is free until the end of the beta, the date shown under the gear at the top right → **License** (December 31, 2026). After that Yoke keeps working, and License has a link to buy a key: $9.99, activating up to three Macs. Nothing is locked either way. Please point people at this page rather than passing the DMG on, so they get the newest build.
+## Support
 
-Builds before 1.0.0-rc.3 stop working on their date; install a newer one from this page.
-
-## Reporting a problem
-
-Click the ⚠ at the top right of the app, describe what happened, and Yoke writes `yoke-report-<time>.zip` to Downloads with its own log, the unit's snapshot and daemon logs, and any macOS crash reports. Nothing is sent automatically. Email the zip to **help@symbia-labs.com**.
-
-## What it never does
-
-Yoke writes only the controls you touch, and every write is read back from the unit. It never changes speaker impedance, saves a preset only when you press Save (over a user preset, or as a new one), never deletes, moves, imports or exports presets, and never touches firmware, passwords or the unit's reset paths. Loading a preset or changing RIG/bank discards unsaved edits on the OX, exactly like turning the physical knob; the app says so before it runs.
+Select ⚠ at the top right of the app to create a report, then email it to **help@symbia-labs.com**. Nothing is sent without your action.
 
 ---
 
