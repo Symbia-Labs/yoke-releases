@@ -1,19 +1,19 @@
 # Yoke
 
-An independent macOS controller for the Universal Audio OX Amp Top Box. Every OX in the room on one screen, the whole rig editable in place, the front panel from software or MIDI, all four insert slots on every channel, and an MCP server so an agent can run the box.
+An independent Mac, iPad and iPhone controller for the Universal Audio OX Amp Top Box. Every OX in the room on one screen, the whole rig editable in place, the front panel from software or MIDI, all four insert slots on every channel, and, on the Mac, an MCP server so an agent can run the box.
 
 This repository holds the downloads and release notes. Yoke's source is not published; the "Source code" archives GitHub attaches to each release contain only this README.
 
-**[Download Yoke for Mac](https://github.com/Symbia-Labs/yoke-releases/releases)** — the newest build is at the top; open the DMG and drag Yoke to Applications.
+**[Get Yoke on the App Store](https://apps.apple.com/app/id6814677910)** — $4.99, one-time purchase for Mac, iPad and iPhone. The Mac builds under [releases](https://github.com/Symbia-Labs/yoke-releases/releases) are earlier betas.
 
 ## Requirements
 
-- macOS 13 or later, on Apple Silicon or Intel (one universal app, from 1.0.0-rc.4).
-- An OX Amp Top Box on firmware 1.2.0, on the same network as the Mac or reachable by address.
+- macOS 13 or later, on Apple Silicon or Intel (one universal app, from 1.0.0-rc.4), or iOS and iPadOS 16 or later.
+- An OX Amp Top Box on firmware 1.2.0, on the same network as the Mac, iPad or iPhone, or reachable by address.
 
 ## Installing
 
-Yoke is signed with our Developer ID and notarized by Apple, so it opens without a Gatekeeper warning.
+These steps are for the beta builds. They are signed with our Developer ID and notarized by Apple, so they open without a Gatekeeper warning.
 
 1. Open the DMG and drag **Yoke** to Applications.
 2. On first launch macOS asks **"Allow Yoke to find devices on local networks?"** Click **Allow**. Yoke finds OX units with mDNS and talks to them over the LAN; without this it sees nothing.
@@ -22,13 +22,13 @@ Builds downloaded before September 21, 2026 were unsigned. Installing a signed b
 
 ## Beta terms
 
-Everything in Yoke is free until the end of the beta, the date shown under the gear at the top right → **License** (December 31, 2026). After that Yoke keeps working, and License has a link to buy a key: $9.99, activating up to three Macs. Nothing is locked either way. Please point people at this page rather than passing the DMG on, so they get the newest build.
+Everything in the beta builds is free until the end of the beta, the date shown under the gear at the top right → **License** (December 31, 2026). After that they keep working. Nothing is locked either way.
 
 Builds before 1.0.0-rc.3 stop working on their date; install a newer one from this page.
 
 ## Reporting a problem
 
-Click the ⚠ at the top right of the app, describe what happened, and Yoke writes `yoke-report-<time>.zip` to Downloads with its own log, the unit's snapshot and daemon logs, and any macOS crash reports. Nothing is sent automatically. Email the zip to **help@symbia-labs.com**.
+Click the ⚠ at the top right of the app, describe what happened, and Yoke writes `yoke-report-<time>.zip` with its own log, the unit's snapshot and daemon logs, and, on the Mac, any macOS crash reports. Nothing is sent automatically. Email the zip to **help@symbia-labs.com**.
 
 ## What it never does
 
